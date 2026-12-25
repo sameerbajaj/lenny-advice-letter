@@ -13,6 +13,14 @@ const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
 export const metadata: Metadata = {
   title: "Lenny's Time Capsule | Advice from Product Leaders",
   description: "Get a personalized letter from leaders featured on Lenny's Podcast who were in your exact situation. Wisdom from Brian Chesky, Julie Zhuo, Shreyas Doshi, and 265+ more.",
+  metadataBase: new URL("https://sameerbajaj.com"),
+  alternates: {
+    canonical: "/tools/lennysletter/",
+  },
+  robots: {
+    index: false,
+    follow: true,
+  },
   icons: {
     icon: [
       { url: "/tools/timecapsule/icons/icon-16.png", sizes: "16x16", type: "image/png" },
